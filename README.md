@@ -1,4 +1,5 @@
 # Trabajo Práctico Integrador - Tienda Online (Primera Entrega)
+Grupo 5 integrado por: Nahuel Godoy, Franco Gianone, Florencia Acosta, Roberto Villarubia y Tomás Fraschetti
 
 Este es el repositorio correspondiente a la primera entrega del Trabajo Práctico Integrador. La aplicación consiste en un sistema de Catálogo para una tienda, implementando una arquitectura Cliente-Servidor (Frontend y Backend).
 
@@ -10,49 +11,49 @@ El proyecto está dividido en dos partes principales:
 
 ## Requisitos Previos
 
-Asegúrate de contar con lo siguiente instalado en tu entorno local:
+Contar con lo siguiente instalado en el entorno local:
 - [Node.js](https://nodejs.org/es/) (v16+)
 - Acceso a una base de datos [MongoDB](https://www.mongodb.com/) en la nube (MongoDB Atlas) o instalación local.
 
-## 🚀 Instalación y Ejecución
+##  Instalación y Ejecución
 
-Sigue estos pasos para correr el proyecto localmente.
+Pasos para le ejecucion del proyecto.
 
 ### 1. Configuración del Backend
 
-1. Abre tu terminal en la raíz del proyecto (`programacion4`).
-2. Instala las dependencias del backend:
+1. Abrir una terminal en la raíz del proyecto (`programacion4`).
+2. Instalar las dependencias del backend:
    ```bash
    npm install
    ```
-3. Verifica que el archivo `.env` en la raíz contiene las siguientes variables:
+3. Verificar que el archivo `.env` en la raíz contiene las siguientes variables:
    ```env
    MONGODB_URI=mongodb+srv://<usuario>:<password>@cluster.mongodb.net/productos?appName=Cluster0
    PORT=3000
    ```
-   *Asegúrate también de que tu dirección IP esté dentro de la "Whitelist" en la pestaña "Network Access" de MongoDB.*
+   *Asegurarse de que la dirección IP de tu red esté dentro de la "Whitelist" en la pestaña "Network Access" de MongoDB.*
 
-4. Inicia el servidor de desarrollo del backend:
+4. Iniciar el servidor de desarrollo del backend:
    ```bash
    npm run dev
    ```
-   Verás en la consola mensaje como `✓ Servidor escuchando en puerto 3000`.
+   Se observará en la consola mensaje como `✓ Servidor escuchando en puerto 3000`.
 
 ### 2. Configuración del Frontend
 
-1. Abre una **nueva** terminal y muévete a la carpeta frontend:
+1. Abrir una **nueva** terminal y dirigirse a la carpeta frontend:
    ```bash
    cd frontend
    ```
-2. Instala las dependencias de React:
+2. Instalar las dependencias de React:
    ```bash
    npm install
    ```
-3. Inicia el entorno de desarrollo del frontend:
+3. Iniciar el entorno de desarrollo del frontend:
    ```bash
    npm run dev
    ```
-4. Abre la dirección `http://localhost:5173` o en el puerto indicado, y podrás visualizar y utilizar el Catálogo.
+4. Abrir la dirección `http://localhost:5173` o en el puerto indicado, permite visualizar y utilizar el Catálogo.
 
 ## Funcionalidades Actuales (Backend)
 - Usuarios: Creación.
